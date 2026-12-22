@@ -13,7 +13,7 @@ For best results, run everything in the Docker container that is part of an ART 
 ## Run this code
 
 To replicate the work we did for this study, run the notebooks in the following order:
-1. DBTL0_LHC.ipynb (Generate initial designs)
+1. DBTL0_LHS.ipynb (Generate initial designs)
 2. DBTL0_processing.ipynb (Train ART on DBTL0 results)
 3. DBTL1_design_D.ipynb, DBTL1_design_M.ipynb, and DBTL1_design_S.ipynb (Generate DBTL1 designs for each plasmid)
 4. normalize_DBTL0-1.ipynb (Scale DBTL0 results to match DBTL1 scale prior to fitting)
