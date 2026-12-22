@@ -4,7 +4,13 @@ This repository holds the code used to find optimized electrical and plasmid con
 
 ## Installation
 
-Clone this repository. If you have an ART install (required for any notebook with "processing" in its title), ensure that processing notebooks are correctly pointing to the location of your ART install. Search those notebooks for `sys.path.append` and ensure it points to the ART directory.
+### If you have an ART install (recommended)
+
+Clone this repository into your ART repository. All notebooks running ART expect to find ART one folder up, so ART will run without further effort.
+
+### If you do not have access to ART
+
+Clone this repository. All notebooks that do not depend on ART will run fine. DBTL0_LHS.ipynb, DBTL1_processing.ipynb, and DBTL2_processing.ipynb will be unusable. No further installation is needed.
 
 ## Requirements
 
