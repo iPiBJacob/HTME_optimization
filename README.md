@@ -6,7 +6,7 @@ This repository holds the code used to find optimized electrical and plasmid con
 
 ### If you have an ART install (recommended)
 
-Clone this repository into your ART repository. All notebooks running ART expect to find ART one folder up, so ART will run without further effort.
+Clone this repository into your ART folder. All notebooks running ART expect to find ART one folder up, so ART will run without further effort.
 
 ### If you do not have access to ART
 
