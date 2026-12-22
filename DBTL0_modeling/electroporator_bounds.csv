@@ -1,0 +1,4 @@
+,Variable,Minimum,Maximum,Increment
+0,voltage,150,300,5.0
+1,time_const,3,15,1.0
+2,log2_plasmid,-2,1,0.25
